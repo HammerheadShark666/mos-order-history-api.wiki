@@ -20,7 +20,7 @@ The Github repository is integrated with Azure to provide continuous integration
 
 The workflow that carries out the CI/CD also executes a Postman collection of tests on the deployed api.
 
-### Order History Database Design
+### Order History Microservice Database Design
 
 <img src="https://github.com/user-attachments/assets/cc66ac76-b46f-4782-9f1c-3d4087703e99" width="60%"/> 
  
